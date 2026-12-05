@@ -1,3 +1,3 @@
-a=input().split("-")
+m,d,y=input().split("-")
 
-print(f"{a[2]}.{a[0]}.{a[1]}")
+print(f"{y}.{m}.{d}")
