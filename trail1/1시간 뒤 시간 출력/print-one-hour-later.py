@@ -1,5 +1,3 @@
-a = input()
+a = input().split(":")
 
-n, m = map(int, a.split(":"))
-
-print(f"{n+1}:{m}")
+print(f"{int(a[0])+1}:{a[1]}")
