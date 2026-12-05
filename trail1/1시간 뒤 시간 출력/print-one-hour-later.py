@@ -1,7 +1,5 @@
-a=input()
+a = input()
 
-arr=a.split(":")
-n=int(arr[0])
-m=int(arr[1])
+n, m = map(int, a.split(":"))
 
 print(f"{n+1}:{m}")
