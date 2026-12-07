@@ -6,42 +6,13 @@ a_temp=int(a_temp)
 b_temp=int(b_temp)
 c_temp=int(c_temp)
 
-if a_temp>=37:
-    if a_cold==('Y'):
-        a_stat='A'
+if a_cold=='Y' and a_temp>=37:
+    if (b_cold=='Y' and b_temp>=37) or (c_cold=='Y' and c_temp>=37):
+        print('E')
     else:
-        a_stat='B'
+        print('N')
 else:
-    if a_cold==('Y'):
-        a_stat='C'
+    if (b_cold=='Y' and b_temp>=37) and (c_cold=='Y' and c_temp>=37):
+        print('E')
     else:
-        a_stat='D'
-
-
-if b_temp>=37:
-    if b_cold==('Y'):
-        b_stat='A'
-    else:
-        b_stat='B'
-else:
-    if b_cold==('Y'):
-        b_stat='C'
-    else:
-        b_stat='D'
-
-
-if c_temp>=37:
-    if c_cold==('Y'):
-        c_stat='A'
-    else:
-        c_stat='B'
-else:
-    if c_cold==('Y'):
-        c_stat='C'
-    else:
-        c_stat='D'
-
-if (a_stat=='A' and b_stat=='A') or (b_stat=='A' and c_stat=='A') or (a_stat=='A' and c_stat=='A'):
-    print('E')
-else:
-    print('N')
+        print('N')
