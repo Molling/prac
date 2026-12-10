@@ -7,4 +7,4 @@ for i in range(10):
     if a%5==0:
         cnt2+=1
     
-print(cnt1,cnt2,end=' ')
+print(cnt1,cnt2)
